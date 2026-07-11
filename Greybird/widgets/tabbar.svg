@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="45" version="1.1">
+ <rect id="north-active-tab-center" style="fill:#ffffff;opacity:0.2" width="32" height="32" x="31" y="10"/>
+ <g id="north-active-tab-left" transform="matrix(0.8,0,0,0.98461538,10.00012,-38.0016)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 h -7.49985 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 H 22.5 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="north-active-tab-top" transform="matrix(0,0.8,0.98461538,0,-17.001455,-10.99998)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 l -7.500275,-1.22e-4 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.7503 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="north-active-tab-bottom" transform="matrix(0,-0.8,0.98461538,0,-17.001455,62.99954)">
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.7503 v 32.5 z"/>
+ </g>
+ <g id="north-active-tab-bottomleft" transform="matrix(0.8,0,0,-0.8,9.99988,79.00108)">
+  <path style="opacity:0.001" d="M 26.25,42.501362 H 18.75015 V 46.2516 H 26.25 Z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,42.501375 H 22.5003 V 46.2516 H 26.25 Z"/>
+  <path style="opacity:0.17" transform="matrix(1.25,0,0,-1.25,-111.2497,1196.2514)" d="m 106,920 v 3 h 1 v -3 z"/>
+ </g>
+ <g id="north-active-tab-right" transform="matrix(-0.8,0,0,0.98461538,84.00016,-38.0018)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 h -7.4998 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.74995 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="north-active-tab-bottomright" transform="matrix(-0.8,0,0,-0.8,84.0004,79.00088)">
+  <path style="opacity:0.001" d="M 26.25,42.501362 H 18.7502 V 46.2516 H 26.25 Z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,42.501125 H 22.50035 V 46.2516 H 26.25 Z"/>
+  <path style="opacity:0.17" transform="matrix(-1.25,0,0,-1.25,203.75035,1196.2511)" d="m 145,920 v 3 h 1 v -3 z"/>
+ </g>
+ <g id="north-active-tab-topleft" transform="translate(26.00012,-878.00022)">
+  <path style="opacity:0.001" d="m -1.00012,882.00022 c 0,0 2.4e-4,4.34313 2.4e-4,5.99998 L 5,888 4.99988,882.00022 Z"/>
+  <path style="opacity:0.17" d="m 5,884 a 4,4 0 0 0 -4,4 h 1 a 3,3 0 0 1 3,-3 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="m 5,885 a 3,3 0 0 0 -3,3 h 3 z"/>
+ </g>
+ <g id="north-active-tab-topright" transform="translate(-0.762627,37.78293)">
+  <path style="opacity:0.001" d="m 69.762627,-33.78293 c 0,0 0,4.34292 0,5.99978 h -5.99988 l -1.2e-4,-5.99978 z"/>
+  <path style="opacity:0.17" d="m 63.762747,-31.78315 a 4,4 0 0 1 4,4 h -1 a 3,3 0 0 0 -3,-3 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="m 63.762747,-30.78315 a 3,3 0 0 1 3,3 h -3 z"/>
+ </g>
+ <rect id="north-focus-hint-top-margin" style="fill:#ff0000" width="2" height="4" x="-48" y="-10" transform="scale(-1)"/>
+ <rect id="north-focus-hint-right-margin" style="fill:#ff0000" width="4" height="2" x="-67" y="-27" transform="scale(-1)"/>
+ <rect id="north-focus-hint-left-margin" style="fill:#ff0000" width="4" height="2" x="-31" y="-27" transform="scale(-1)"/>
+ <rect id="north-focus-hint-bottom-margin" style="fill:#ff0000" width="2" height="3" x="-48" y="-45" transform="scale(-1)"/>
+ <rect id="hint-stretch-borders" style="fill:#ff0000" width="4" height="4" x="0" y="34"/>
+ <rect id="south-active-tab-center" style="fill:#ffffff;opacity:0.2" width="32" height="32" x="75" y="-39" transform="scale(1,-1)"/>
+ <g id="south-active-tab-left" transform="matrix(0.8,0,0,-0.98461538,54,87.0014)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 h -7.49985 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 H 22.5 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="south-active-tab-bottom" transform="matrix(0,-0.8,0.98461538,0,26.998425,59.99978)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 l -7.500275,-1.22e-4 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.7503 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="south-active-tab-top" transform="matrix(0,0.8,0.98461538,0,26.998425,-13.99974)">
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.7503 v 32.5 z"/>
+ </g>
+ <g id="south-active-tab-topleft" transform="matrix(0.8,0,0,0.8,53.99976,-30.00128)">
+  <path style="opacity:0.001" d="M 26.25,42.501362 H 18.75015 V 46.2516 H 26.25 Z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,42.501375 H 22.5003 V 46.2516 H 26.25 Z"/>
+  <path style="opacity:0.17" transform="matrix(1.25,0,0,-1.25,-111.2497,1196.2514)" d="m 106,920 v 3 h 1 v -3 z"/>
+ </g>
+ <g id="south-active-tab-right" transform="matrix(-0.8,0,0,-0.98461538,128.00004,87.0016)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 h -7.4998 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.74995 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="south-active-tab-topright" transform="matrix(-0.8,0,0,0.8,128.00028,-30.00108)">
+  <path style="opacity:0.001" d="M 26.25,42.501362 H 18.7502 V 46.2516 H 26.25 Z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,42.501125 H 22.50035 V 46.2516 H 26.25 Z"/>
+  <path style="opacity:0.17" transform="matrix(-1.25,0,0,-1.25,203.75035,1196.2511)" d="m 145,920 v 3 h 1 v -3 z"/>
+ </g>
+ <g id="south-active-tab-bottomleft" transform="matrix(1,0,0,-1,70,927.00002)">
+  <path style="opacity:0.001" d="m -1.00012,882.00022 c 0,0 2.4e-4,4.34313 2.4e-4,5.99998 L 5,888 4.99988,882.00022 Z"/>
+  <path style="opacity:0.17" d="m 5,884 a 4,4 0 0 0 -4,4 h 1 a 3,3 0 0 1 3,-3 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="m 5,885 a 3,3 0 0 0 -3,3 h 3 z"/>
+ </g>
+ <g id="south-active-tab-bottomright" transform="matrix(1,0,0,-1,43.237253,11.21687)">
+  <path style="opacity:0.001" d="m 69.762627,-33.78293 c 0,0 0,4.34292 0,5.99978 h -5.99988 l -1.2e-4,-5.99978 z"/>
+  <path style="opacity:0.17" d="m 63.762747,-31.78315 a 4,4 0 0 1 4,4 h -1 a 3,3 0 0 0 -3,-3 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="m 63.762747,-30.78315 a 3,3 0 0 1 3,3 h -3 z"/>
+ </g>
+ <rect id="south-focus-hint-right-margin" style="fill:#ff0000" width="4" height="2" x="-111" y="-24" transform="scale(-1)"/>
+ <rect id="south-focus-hint-left-margin" style="fill:#ff0000" width="4" height="2" x="-75" y="-24" transform="scale(-1)"/>
+ <rect id="south-focus-hint-bottom-margin" style="fill:#ff0000" width="2" height="4" x="-92" y="-43" transform="scale(-1)"/>
+ <rect id="south-focus-hint-top-margin" style="fill:#ff0000" width="2" height="3" x="-92" y="-7" transform="scale(-1)"/>
+ <rect id="west-active-tab-center" style="fill:#ffffff;opacity:0.2" width="32" height="32" x="-38" y="127" transform="rotate(-90)"/>
+ <g id="west-active-tab-bottom" transform="matrix(0,-0.8,0.98461538,0,78.998596,58.999877)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 h -7.49985 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 H 22.5 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="west-active-tab-left" transform="matrix(0.8,0,0,-0.98461538,106.00022,86.001451)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 l -7.500275,-1.22e-4 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.7503 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="west-active-tab-right" transform="matrix(-0.8,0,0,-0.98461538,179.99974,86.001451)">
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.7503 v 32.5 z"/>
+ </g>
+ <g id="west-active-tab-bottomright" transform="matrix(0,-0.8,-0.8,0,196.00128,59.000117)">
+  <path style="opacity:0.001" d="M 26.25,42.501362 H 18.75015 V 46.2516 H 26.25 Z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,42.501375 H 22.5003 V 46.2516 H 26.25 Z"/>
+  <path style="opacity:0.17" transform="matrix(1.25,0,0,-1.25,-111.2497,1196.2514)" d="m 106,920 v 3 h 1 v -3 z"/>
+ </g>
+ <g id="west-active-tab-top" transform="matrix(0,0.8,0.98461538,0,78.998396,-15.000163)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 h -7.4998 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.74995 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="west-active-tab-topright" transform="matrix(0,0.8,-0.8,0,196.00108,-15.000403)">
+  <path style="opacity:0.001" d="M 26.25,42.501362 H 18.7502 V 46.2516 H 26.25 Z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,42.501125 H 22.50035 V 46.2516 H 26.25 Z"/>
+  <path style="opacity:0.17" transform="matrix(-1.25,0,0,-1.25,203.75035,1196.2511)" d="m 145,920 v 3 h 1 v -3 z"/>
+ </g>
+ <g id="west-active-tab-bottomleft" transform="rotate(-90,-359.00008,401.99995)">
+  <path style="opacity:0.001" d="m -1.00012,882.00022 c 0,0 2.4e-4,4.34313 2.4e-4,5.99998 L 5,888 4.99988,882.00022 Z"/>
+  <path style="opacity:0.17" d="m 5,884 a 4,4 0 0 0 -4,4 h 1 a 3,3 0 0 1 3,-3 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="m 5,885 a 3,3 0 0 0 -3,3 h 3 z"/>
+ </g>
+ <g id="west-active-tab-topleft" transform="rotate(-90,112.27288,-42.510252)">
+  <path style="opacity:0.001" d="m 69.762627,-33.78293 c 0,0 0,4.34292 0,5.99978 h -5.99988 l -1.2e-4,-5.99978 z"/>
+  <path style="opacity:0.17" d="m 63.762747,-31.78315 a 4,4 0 0 1 4,4 h -1 a 3,3 0 0 0 -3,-3 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="m 63.762747,-30.78315 a 3,3 0 0 1 3,3 h -3 z"/>
+ </g>
+ <rect id="east-active-tab-center" style="fill:#ffffff;opacity:0.2" width="32" height="32" x="-38" y="-204" transform="matrix(0,-1,-1,0,0,0)"/>
+ <g id="east-active-tab-bottom" transform="matrix(0,-0.8,-0.98461538,0,252.0016,58.99988)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 h -7.49985 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 H 22.5 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="east-active-tab-right" transform="matrix(-0.8,0,0,-0.98461538,224.99998,86.001454)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 l -7.500275,-1.22e-4 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.7503 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="east-active-tab-left" transform="matrix(0.8,0,0,-0.98461538,151.00046,86.001454)">
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.7503 v 32.5 z"/>
+ </g>
+ <g id="east-active-tab-bottomleft" transform="matrix(0,-0.8,0.8,0,134.99892,59.00012)">
+  <path style="opacity:0.001" d="M 26.25,42.501362 H 18.75015 V 46.2516 H 26.25 Z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,42.501375 H 22.5003 V 46.2516 H 26.25 Z"/>
+  <path style="opacity:0.17" transform="matrix(1.25,0,0,-1.25,-111.2497,1196.2514)" d="m 106,920 v 3 h 1 v -3 z"/>
+ </g>
+ <g id="east-active-tab-top" transform="matrix(0,0.8,-0.98461538,0,252.0018,-15.00016)">
+  <path style="opacity:0.001" d="M 26.25,81.2514 V 48.7516 h -7.4998 v 32.5 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,81.2514 V 48.7516 h -3.74995 v 32.5 z"/>
+  <path style="opacity:0.17" d="m 21.25,48.7516 v 32.5 h 1.2497 v -32.5 z"/>
+ </g>
+ <g id="east-active-tab-topleft" transform="matrix(0,0.8,0.8,0,134.99912,-15.0004)">
+  <path style="opacity:0.001" d="M 26.25,42.501362 H 18.7502 V 46.2516 H 26.25 Z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="M 26.25,42.501125 H 22.50035 V 46.2516 H 26.25 Z"/>
+  <path style="opacity:0.17" transform="matrix(-1.25,0,0,-1.25,203.75035,1196.2511)" d="m 145,920 v 3 h 1 v -3 z"/>
+ </g>
+ <g id="east-active-tab-bottomright" transform="matrix(0,-1,-1,0,1092.0002,42.99988)">
+  <path style="opacity:0.001" d="m -1.00012,882.00022 c 0,0 2.4e-4,4.34313 2.4e-4,5.99998 L 5,888 4.99988,882.00022 Z"/>
+  <path style="opacity:0.17" d="m 5,884 a 4,4 0 0 0 -4,4 h 1 a 3,3 0 0 1 3,-3 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="m 5,885 a 3,3 0 0 0 -3,3 h 3 z"/>
+ </g>
+ <g id="east-active-tab-topright" transform="matrix(0,-1,-1,0,176.21707,69.762626)">
+  <path style="opacity:0.001" d="m 69.762627,-33.78293 c 0,0 0,4.34292 0,5.99978 h -5.99988 l -1.2e-4,-5.99978 z"/>
+  <path style="opacity:0.17" d="m 63.762747,-31.78315 a 4,4 0 0 1 4,4 h -1 a 3,3 0 0 0 -3,-3 z"/>
+  <path style="fill:#ffffff;opacity:0.2" d="m 63.762747,-30.78315 a 3,3 0 0 1 3,3 h -3 z"/>
+ </g>
+ <rect id="west-focus-hint-right-margin" style="fill:#ff0000" width="3" height="2" x="-162" y="-23" transform="scale(-1)"/>
+ <rect id="west-focus-hint-left-margin" style="fill:#ff0000" width="4" height="2" x="-127" y="-23" transform="scale(-1)"/>
+ <rect id="west-focus-hint-bottom-margin" style="fill:#ff0000" width="2" height="4" x="-144" y="-42" transform="scale(-1)"/>
+ <rect id="west-focus-hint-top-margin" style="fill:#ff0000" width="2" height="4" x="-144" y="-6" transform="scale(-1)"/>
+ <rect id="east-focus-hint-right-margin" style="fill:#ff0000" width="4" height="2" x="-208" y="-23" transform="scale(-1)"/>
+ <rect id="east-focus-hint-left-margin" style="fill:#ff0000" width="3" height="2" x="-172" y="-23" transform="scale(-1)"/>
+ <rect id="east-focus-hint-bottom-margin" style="fill:#ff0000" width="2" height="4" x="-189" y="-42" transform="scale(-1)"/>
+ <rect id="east-focus-hint-top-margin" style="fill:#ff0000" width="2" height="4" x="-189" y="-6" transform="scale(-1)"/>
+</svg>
